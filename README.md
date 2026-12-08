@@ -1,3 +1,5 @@
+[![CI](https://github.com)](https://github.com)
+
 [![Streamlit App](https://shields.io)](https://streamlit.app)
 ![Python](https://shields.io)
 ![Model](https://shields.io²%200.9995-brightgreen)
