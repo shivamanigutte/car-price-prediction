@@ -1,3 +1,12 @@
+[![Streamlit App](https://streamlit.io)](https://streamlit.app)
+![Python](https://shields.io)
+![Model](https://shields.io(R²%200.9995)-brightgreen)
+![License](https://shields.io)
+
+**Live Web App:** [shiva-car-price.streamlit.app](https://streamlit.app)
+
+---
+
 # Used-Car Price Prediction
 
 Predict a used car's current price from 10 vehicle attributes (1,000 vehicles).
@@ -140,3 +149,31 @@ CHANGES.md            bugs found in the original notebook
 ## Author
 
 Shivamani Ravishanker Gutte, [GitHub](https://github.com/shivamanigutte)
+
+---
+
+## Project Structure
+```text
+car-price-prediction/
+├── app/            # Streamlit web application (streamlit_app.py)
+├── data/           # Raw and processed vehicle datasets
+├── models/         # Saved Ridge regression pipeline & artifacts
+├── notebooks/      # Exploratory analysis & original Keras baseline
+├── reports/        # Benchmark visualizations & summary charts
+├── src/            # Feature engineering, training & evaluation scripts
+├── tests/          # Unit tests for pipeline & predictions
+└── requirements.txt
+```
+
+## Quick Start
+```bash
+# 1. Clone the repository
+git clone https://github.com/shivamanigutte/car-price-prediction.git
+cd car-price-prediction
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Launch the Streamlit app locally
+streamlit run app/streamlit_app.py
+```
