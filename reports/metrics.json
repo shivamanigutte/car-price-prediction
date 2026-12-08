@@ -1,0 +1,25 @@
+{
+  "model": "Ridge",
+  "feature_set": "10 + engineered",
+  "features": [
+    "on road old",
+    "on road now",
+    "years",
+    "km",
+    "rating",
+    "condition",
+    "economy",
+    "top speed",
+    "hp",
+    "torque",
+    "km_per_year",
+    "condition_sq",
+    "years_sq"
+  ],
+  "test_r2": 0.999493446432728,
+  "test_mae": 2548.8456759287033,
+  "test_rmse": 2918.1600868157766,
+  "interval_90_low": -4220.861221092299,
+  "interval_90_high": 5038.96269383241,
+  "interval_coverage_on_test": 0.91
+}
