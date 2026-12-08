@@ -1,10 +1,11 @@
-[![Streamlit App](https://streamlit.io)](https://streamlit.app)
+[![Streamlit App](https://shields.io)](https://streamlit.app)
 ![Python](https://shields.io)
-![Model](https://shields.io(R²%200.9995)-brightgreen)
+![Model](https://shields.io²%200.9995-brightgreen)
 ![License](https://shields.io)
 
 **Live Web App:** [shiva-car-price.streamlit.app](https://streamlit.app)
 
+---
 ---
 ---
 
